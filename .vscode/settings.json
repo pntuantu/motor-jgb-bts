@@ -1,0 +1,8 @@
+{
+    "idf.currentSetup": "Z:/esp_tools/Espressif/frameworks/esp-idf-v5.5.1/",
+    "idf.portWin": "COM3",
+    "idf.openOcdConfigs": [
+        "board/esp32s3-builtin.cfg"
+    ],
+    "idf.flashType": "UART"
+}
